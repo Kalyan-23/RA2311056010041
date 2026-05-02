@@ -22,9 +22,9 @@ interface SignalCardProps {
 }
 
 const accentMap: Record<CampusSignal["signalType"], string> = {
-  Placement: "#8a3b12",
-  Result: "#245f73",
-  Event: "#216f4f",
+  Placement: "#2563eb",
+  Result: "#0f766e",
+  Event: "#64748b",
 };
 
 export function SignalCard({ signal, emphasizePriority = false }: SignalCardProps) {
@@ -36,16 +36,16 @@ export function SignalCard({ signal, emphasizePriority = false }: SignalCardProp
       elevation={0}
       sx={{
         height: "100%",
-        border: "1px solid rgba(29, 26, 23, 0.08)",
-        borderLeft: `6px solid ${accentMap[signal.signalType]}`,
-        backgroundColor: alreadySeen ? "rgba(255, 250, 244, 0.72)" : "background.paper",
+        border: "1px solid rgba(148, 163, 184, 0.18)",
+        borderLeft: `4px solid ${accentMap[signal.signalType]}`,
+        backgroundColor: alreadySeen ? "#f8fafc" : "background.paper",
         boxShadow: emphasizePriority
-          ? "0 18px 40px rgba(138, 59, 18, 0.12)"
-          : "0 10px 24px rgba(29, 26, 23, 0.06)",
+          ? "0 10px 24px rgba(37, 99, 235, 0.08)"
+          : "0 4px 12px rgba(15, 23, 42, 0.05)",
         transition: "transform 180ms ease, box-shadow 180ms ease",
         "&:hover": {
-          transform: "translateY(-2px)",
-          boxShadow: "0 16px 30px rgba(29, 26, 23, 0.12)",
+          transform: "translateY(-1px)",
+          boxShadow: "0 8px 18px rgba(15, 23, 42, 0.08)",
         },
       }}
     >
@@ -106,4 +106,3 @@ export function SignalCard({ signal, emphasizePriority = false }: SignalCardProp
     </Card>
   );
 }
-
