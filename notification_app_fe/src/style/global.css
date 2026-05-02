@@ -1,0 +1,17 @@
+:root {
+  color: #1d1a17;
+  background:
+    radial-gradient(circle at top left, rgba(197, 107, 55, 0.16), transparent 32%),
+    linear-gradient(180deg, #f6f1eb 0%, #f0e7dc 100%);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
