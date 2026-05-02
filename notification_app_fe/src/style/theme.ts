@@ -3,45 +3,48 @@ import { createTheme } from "@mui/material/styles";
 export const pulseTheme = createTheme({
   palette: {
     primary: {
-      main: "#2563eb",
-      light: "#60a5fa",
-      dark: "#1d4ed8",
+      main: "#8a3b12",
+      light: "#c56b37",
+      dark: "#5a1f07",
     },
     secondary: {
-      main: "#475569",
+      main: "#245f73",
     },
     background: {
-      default: "#f8fafc",
-      paper: "#ffffff",
+      default: "#f6f1eb",
+      paper: "#fffaf4",
     },
     success: {
-      main: "#059669",
+      main: "#216f4f",
     },
     warning: {
-      main: "#d97706",
+      main: "#b66816",
     },
     text: {
-      primary: "#0f172a",
-      secondary: "#475569",
+      primary: "#1d1a17",
+      secondary: "#5a524c",
     },
   },
   typography: {
-    fontFamily: '"Segoe UI", Arial, sans-serif',
+    fontFamily: '"Trebuchet MS", "Segoe UI", sans-serif',
     h1: {
       fontWeight: 700,
+      letterSpacing: "-0.02em",
     },
     h2: {
       fontWeight: 700,
+      letterSpacing: "-0.02em",
     },
     h3: {
-      fontWeight: 600,
+      fontWeight: 700,
     },
     button: {
       textTransform: "none",
-      fontWeight: 600,
+      fontWeight: 700,
     },
   },
   shape: {
-    borderRadius: 12,
+    borderRadius: 18,
   },
 });
+

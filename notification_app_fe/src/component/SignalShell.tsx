@@ -5,6 +5,7 @@ import VisibilityRoundedIcon from "@mui/icons-material/VisibilityRounded";
 import React from "react";
 import {
   Alert,
+  Box,
   Button,
   Chip,
   CircularProgress,
@@ -81,19 +82,30 @@ export function SignalShell({
           elevation={0}
           sx={{
             p: { xs: 2.5, md: 4 },
-            backgroundColor: "background.paper",
-            color: "text.primary",
-            border: "1px solid rgba(148, 163, 184, 0.22)",
+            background:
+              "linear-gradient(135deg, rgba(138,59,18,0.96) 0%, rgba(36,95,115,0.92) 100%)",
+            color: "white",
+            overflow: "hidden",
+            position: "relative",
           }}
         >
+          <Box
+            sx={{
+              position: "absolute",
+              inset: 0,
+              background:
+                "radial-gradient(circle at top right, rgba(255,255,255,0.22), transparent 28%)",
+              pointerEvents: "none",
+            }}
+          />
           <Grid container spacing={3} alignItems="center">
             <Grid size={{ xs: 12, md: 8 }}>
               <Stack spacing={1.5}>
-                <Typography variant="overline" sx={{ color: "primary.main", letterSpacing: "0.12em" }}>
+                <Typography variant="overline" sx={{ opacity: 0.9, letterSpacing: "0.18em" }}>
                   {eyebrow}
                 </Typography>
                 <Typography variant="h3">{heading}</Typography>
-                <Typography variant="body1" sx={{ maxWidth: 720, color: "text.secondary" }}>
+                <Typography variant="body1" sx={{ maxWidth: 720, opacity: 0.92 }}>
                   {description}
                 </Typography>
               </Stack>
@@ -104,8 +116,8 @@ export function SignalShell({
                 sx={{
                   p: 2,
                   borderRadius: 3,
-                  backgroundColor: "#f8fafc",
-                  border: "1px solid rgba(148, 163, 184, 0.2)",
+                  backgroundColor: "rgba(255,255,255,0.12)",
+                  backdropFilter: "blur(8px)",
                 }}
               >
                 <Stack direction="row" spacing={1} alignItems="center">
