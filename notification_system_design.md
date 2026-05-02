@@ -128,3 +128,12 @@ The interface is designed as a campus operations dashboard rather than a generic
 - Read state persistence improves continuity for repeat users
 - The design leaves room for upgrading the data layer to polling, SSE, or WebSocket feeds later
 
+### Screenshots
+<img width="1890" height="945" alt="Screenshot 2026-05-02 114954" src="https://github.com/user-attachments/assets/10148967-b8f1-4199-b878-6f7f73599439" />
+<br><br>
+<img width="1885" height="947" alt="Screenshot 2026-05-02 115006" src="https://github.com/user-attachments/assets/11195e9e-4e4e-49b1-9813-1dad9415b32b" />
+<br><br>
+<img width="1878" height="935" alt="Screenshot 2026-05-02 115018" src="https://github.com/user-attachments/assets/acec2b1e-5b12-439a-8d2e-37452500b82f" />
+<br><br>
+<img width="1875" height="945" alt="Screenshot 2026-05-02 115029" src="https://github.com/user-attachments/assets/e25187ce-8472-4b5d-b023-c7e073b18a20" />
+
